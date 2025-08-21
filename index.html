@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sahil Khwaza | International Business & Digital Marketing</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .hero-bg {
+            background-color: #f8fafc;
+        }
+        .section-title {
+            @apply text-3xl font-bold text-gray-800 mb-8 text-center;
+        }
+        .card {
+            @apply bg-white rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300;
+        }
+        nav a {
+            @apply text-gray-600 hover:text-indigo-600 px-3 py-2 rounded-md text-sm font-medium transition-colors;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-700">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white/80 backdrop-blur-md shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold text-indigo-600">Sahil Khwaza</a>
+            <div class="hidden md:flex items-center space-x-1">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden flex items-center">
+                <i data-feather="menu"></i>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden">
+            <a href="#home" class="block py-2 px-4 text-sm hover:bg-gray-100">Home</a>
+            <a href="#about" class="block py-2 px-4 text-sm hover:bg-gray-100">About</a>
+            <a href="#skills" class="block py-2 px-4 text-sm hover:bg-gray-100">Skills</a>
+            <a href="#experience" class="block py-2 px-4 text-sm hover:bg-gray-100">Experience</a>
+            <a href="#projects" class="block py-2 px-4 text-sm hover:bg-gray-100">Projects</a>
+            <a href="#contact" class="block py-2 px-4 text-sm hover:bg-gray-100">Contact</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-bg pt-20 pb-12">
+            <div class="container mx-auto px-6 flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 text-center md:text-left mb-8 md:mb-0">
+                    <h1 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">Hi, I'm Sahil Khwaza</h1>
+                    <p class="text-lg text-gray-600 mb-6">An MBA student specializing in <span class="font-semibold text-indigo-600">International Business</span>, with a passion for Digital Marketing and Logistics. I focus on driving business growth in the import-export sector.</p>
+                    <div class="flex flex-col sm:flex-row justify-center md:justify-start gap-4">
+                        <a href="sahil.pdf" download="Sahil-Khwaza-Resume.pdf" class="bg-indigo-600 text-white font-bold py-3 px-6 rounded-lg hover:bg-indigo-700 transition-colors text-center">Download Resume</a>
+                        <a href="https://www.linkedin.com/in/sahil-khwaza-IB/" target="_blank" rel="noopener noreferrer" class="bg-white text-indigo-600 font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition-colors border border-indigo-600 text-center">View LinkedIn</a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 flex justify-center">
+                    <img src="https://i.imgur.com/8l5k5a5.png" alt="Sahil Khwaza" class="rounded-full w-64 h-64 md:w-80 md:h-80 object-cover shadow-xl border-4 border-white">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20">
+            <div class="container mx-auto px-6">
+                <h2 class="section-title">About Me</h2>
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                    <div class="md:w-1/3">
+                        <img src="https://googleusercontent.com/file_content/3" alt="Digital Sales & Marketing" class="rounded-lg shadow-lg w-full">
+                    </div>
+                    <div class="md:w-2/3">
+                        <p class="mb-4">I am a results-oriented Master of Business Administration candidate with hands-on experience in digital marketing and logistics. My background includes managing B2B social media, generating qualified leads, and optimizing transport routes to enhance efficiency.</p>
+                        <p class="mb-4">I thrive in dynamic environments where I can apply my analytical skills to solve complex problems. From conducting technical SEO audits to managing targeted ad campaigns, I am passionate about leveraging technology to achieve business objectives in the import-export domain.</p>
+                        <p>Currently pursuing my MBA with a specialization in <span class="font-semibold">International Business</span> at Lovely Professional University, I am eager to connect with industry professionals and explore opportunities where I can contribute to innovative projects.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-20 bg-gray-100">
+            <div class="container mx-auto px-6">
+                <h2 class="section-title">My Skills</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-700 mb-4 text-center">Technical Skills</h3>
+                        <div class="flex flex-wrap justify-center gap-3">
+                            <span class="bg-indigo-100 text-indigo-800 text-sm font-medium px-4 py-2 rounded-full">MS Word</span>
+                            <span class="bg-indigo-100 text-indigo-800 text-sm font-medium px-4 py-2 rounded-full">MS PowerPoint</span>
+                            <span class="bg-indigo-100 text-indigo-800 text-sm font-medium px-4 py-2 rounded-full">MS Excel</span>
+                            <span class="bg-indigo-100 text-indigo-800 text-sm font-medium px-4 py-2 rounded-full">Canva</span>
+                            <span class="bg-indigo-100 text-indigo-800 text-sm font-medium px-4 py-2 rounded-full">Google Analytics</span>
+                            <span class="bg-indigo-100 text-indigo-800 text-sm font-medium px-4 py-2 rounded-full">AI Tools</span>
+                            <span class="bg-indigo-100 text-indigo-800 text-sm font-medium px-4 py-2 rounded-full">Figma</span>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-700 mb-4 text-center">Soft Skills</h3>
+                        <div class="flex flex-wrap justify-center gap-3">
+                            <span class="bg-emerald-100 text-emerald-800 text-sm font-medium px-4 py-2 rounded-full">Leadership</span>
+                            <span class="bg-emerald-100 text-emerald-800 text-sm font-medium px-4 py-2 rounded-full">Critical Thinking</span>
+                            <span class="bg-emerald-100 text-emerald-800 text-sm font-medium px-4 py-2 rounded-full">Collaboration</span>
+                            <span class="bg-emerald-100 text-emerald-800 text-sm font-medium px-4 py-2 rounded-full">Multitasking</span>
+                            <span class="bg-emerald-100 text-emerald-800 text-sm font-medium px-4 py-2 rounded-full">Adaptability</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="py-20">
+            <div class="container mx-auto px-6">
+                <h2 class="section-title">Work Experience</h2>
+                <div class="relative border-l-2 border-indigo-200">
+                    <!-- The Indus Group -->
+                    <div class="mb-12 ml-6">
+                        <span class="absolute flex items-center justify-center w-6 h-6 bg-indigo-200 rounded-full -left-3 ring-8 ring-white">
+                            <i data-feather="briefcase" class="w-4 h-4 text-indigo-600"></i>
+                        </span>
+                        <div class="bg-white p-6 rounded-lg shadow-md border border-gray-200">
+                            <h3 class="text-xl font-semibold text-gray-800">Digital Marketing Intern</h3>
+                            <p class="text-md font-medium text-indigo-600 mb-1">The Indus Group | Gurugram</p>
+                            <time class="block mb-2 text-sm font-normal leading-none text-gray-500">June 2025 - August 2025</time>
+                            <ul class="list-disc list-inside text-gray-600 space-y-1">
+                                <li>Managed B2B social media channels to increase brand presence.</li>
+                                <li>Compiled a database of 5,000+ qualified import-export leads.</li>
+                                <li>Analyzed market data to identify high-potential B2B clients.</li>
+                                <li>Increased client base by 13% through strategic outreach.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- NEW Bharat Transportation.co -->
+                    <div class="mb-12 ml-6">
+                        <span class="absolute flex items-center justify-center w-6 h-6 bg-indigo-200 rounded-full -left-3 ring-8 ring-white">
+                             <i data-feather="truck" class="w-4 h-4 text-indigo-600"></i>
+                        </span>
+                        <div class="bg-white p-6 rounded-lg shadow-md border border-gray-200">
+                            <h3 class="text-xl font-semibold text-gray-800">Logistic Intern</h3>
+                            <p class="text-md font-medium text-indigo-600 mb-1">NEW Bharat Transportation.co | Uttarakhand</p>
+                            <time class="block mb-2 text-sm font-normal leading-none text-gray-500">June 2023 - August 2023</time>
+                            <ul class="list-disc list-inside text-gray-600 space-y-1">
+                                <li>Handled data entry and documentation for lading bills and invoices.</li>
+                                <li>Enhanced transport routes to reduce delivery times and costs.</li>
+                                <li>Generated performance reports to guide management decisions.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-20 bg-gray-100">
+            <div class="container mx-auto px-6">
+                <h2 class="section-title">Projects</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Project 1 -->
+                    <div class="card">
+                        <img src="https://googleusercontent.com/file_content/0" alt="Project 1" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="font-bold text-xl mb-2">Integrated Digital Marketing Campaign</h3>
+                            <p class="text-gray-700 text-base">Developed a comprehensive digital marketing strategy for "The Designer Collection," including SEO, content creation, and social media advertising to boost audience engagement.</p>
+                        </div>
+                    </div>
+                    <!-- Project 2 -->
+                    <div class="card">
+                         <img src="https://googleusercontent.com/file_content/1" alt="Project 2" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="font-bold text-xl mb-2">Unbranded to Branded</h3>
+                            <p class="text-gray-700 text-base">Created a commission-based sales model and partnered with 30+ local PGs and hostels, increasing their performance by 20-25% through targeted digital and local marketing.</p>
+                        </div>
+                    </div>
+                     <!-- Project 3 -->
+                    <div class="card">
+                         <img src="https://googleusercontent.com/file_content/2" alt="Project 3" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="font-bold text-xl mb-2">Logistics Optimization</h3>
+                            <p class="text-gray-700 text-base">Analyzed and improved transportation routes, leading to significant reductions in delivery times and operational costs for a local logistics company.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="max-w-2xl mx-auto mb-8">I'm always open to discussing new projects, creative ideas, or opportunities to be part of an amazing team. Feel free to reach out to me.</p>
+                <div class="flex justify-center items-center space-x-6">
+                    <a href="mailto:sahilkhwaza790@gmail.com" class="text-gray-600 hover:text-indigo-600 transition-colors">
+                        <i data-feather="mail" class="w-8 h-8"></i>
+                        <span class="sr-only">Email</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/sahil-khwaza-IB/" target="_blank" rel="noopener noreferrer" class="text-gray-600 hover:text-indigo-600 transition-colors">
+                        <i data-feather="linkedin" class="w-8 h-8"></i>
+                        <span class="sr-only">LinkedIn</span>
+                    </a>
+                    <a href="tel:+917906626025" class="text-gray-600 hover:text-indigo-600 transition-colors">
+                        <i data-feather="phone" class="w-8 h-8"></i>
+                        <span class="sr-only">Phone</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-6">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 Sahil Khwaza. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+                // Close mobile menu on link click
+                if (!mobileMenu.classList.contains('hidden')) {
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
